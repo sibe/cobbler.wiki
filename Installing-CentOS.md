@@ -53,7 +53,7 @@ The last step is to associate a machine with the profiles we want them installed
 
 Check the result with the `cobbler system report` command.   
 
->**Performing the client installation**
+>**Performing Installation**
 
 To perform a fully automatic installation using cobbler's configuration previously created, a machine must be configured to boot from the network.
 

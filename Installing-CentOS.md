@@ -33,6 +33,33 @@ Check the result with the following command:
     Red Hat Management Key         : <<inherit>>
     Red Hat Management Server      : <<inherit>>
     Template Files                 : {}
+    
+> **Creating a Kickstart file**  
+
+The next step is to create a kickstart file to be used for an automatic installation. We can start with the kickstart template based on the files available from `/var/lib/cobbler/kickstarts`. After creating the file, we copy it to `/var/lib/cobbler/kickstarts`.   
+  
+> **Creating a Profile**
+
+Profiles are the core unit of provisioning and at least one profile must exist for every distribution to be provisioned.
+
+The following command will create a profile and associate it with the distro previously added:
+
+    # cobbler profile add --name=centos64 --distro=CentOS-64-x86_64 --kickstart=/var/lib/cobbler/kickstart/centos64.ks
+
+Check the result with the `cobbler profile report`.   
+
+>**Register a client machine and associate it with a profile**
+   
+The last step is to associate a machine with the profiles we want them installed with.
+  
+    # cobbler system add --name=centos-machine --profile=centos64 --mac=00:50:56:37:9F:4B --ip-address=10.1.8.205
+
+Check the result with the `cobbler system report` command.
+
+
+
+
+ 
 
 
     

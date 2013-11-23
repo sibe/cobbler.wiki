@@ -1,6 +1,12 @@
 >**Installing Cobbler**
 
-Install the tool and the `dnsmasq` package, which we use for providing network parameters to clients. As the root user, issue the install command:
+Disable SELinux by editing `/etc/selinux/config` and change `SELinux=Enforcing` to `SELinux=disabled` if you are not familiar with SELinux troubleshooting or modifying SELinux policy, then reboot your system.
+
+In Red Hat flavours distributions, Cobbler package is hosted by the EPEL Repository. Download and install the repository with the following command:   
+
+    # rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6.8.noarch.rpm
+
+Install the tool and the `dnsmasq` package, which we use for providing network parameters to clients. We also need to install the `pykickstart` package to enable the kickstart validator. As the root user, issue the install command:
 
     # yum -y install cobbler dnsmasq
 

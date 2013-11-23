@@ -20,7 +20,7 @@ Once the packages are installed, start the necessary services:
 
 To test whether Cobbler is running correctly, type `cobbler check`. This command reports configuration points that might need adjustment. If you make changes following the suggestions, make sure to restart the `cobblerd` service so the changes are applied.
 
->###Configuring Cobbler###
+>####Configuring Cobbler
 
 The main Cobbler configuration file is `/etc/cobbler/settings`. Open the file and set the following parameters:
 

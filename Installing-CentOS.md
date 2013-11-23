@@ -1,6 +1,3 @@
-### Installing CentOS  
-  
-
 > **Creating a Distro Object**
    
 The easiest way to add a distribution record, a "distro", to the cobbler configuration is to mount the media and extract its content using the `cobbler import` command.

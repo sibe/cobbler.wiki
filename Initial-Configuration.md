@@ -67,7 +67,7 @@ The content of `/etc/cobbler/dnsmasq.template` file:
     addn-hosts = /var/lib/cobbler/cobbler_hosts
     dhcp-range=10.1.2.100,10.1.2.199,255.255.255.0
     dhcp-ignore=tag:!known
-    dhcp-opt ion=3,$next _server
+    dhcp-option=3,$next _server
     dhcp-lease-max=1000
     dhcp-authoritative
     dhcp-boot=pxelinux.0

@@ -7,3 +7,5 @@ Cobbler uses a tiered concept of Distributions, Profiles, Systems, and (optional
 * **Systems** associate a MAC, IP, and other networking details with a profile and optionally customize the metadata further.
 * **Repositories** contain yum mirror information. Using cobbler to mirror repositories is an optional feature, though provisioning and package management share a lot in common.
 * **Images** are a catch-all concept for things that do not play nicely in the "distribution" category. Most users will not need these records initially and these are described later in the document.
+
+![Cobbler logo](https://raw.github.com/sibe/cobbler/master/logo-cobbler.png)

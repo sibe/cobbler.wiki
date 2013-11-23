@@ -1,4 +1,4 @@
-> #####Creating a Distro Object
+> **Creating a Distro Object**
    
 The easiest way to add a distribution record, a "distro", to the cobbler configuration is to mount the media and extract its content using the `cobbler import` command.   
 
@@ -31,11 +31,11 @@ Check the result with the following command:
     Red Hat Management Server      : <<inherit>>
     Template Files                 : {}
     
-> ####Creating a Kickstart file  
+> **Creating a Kickstart file** 
 
 The next step is to create a kickstart file to be used for an automatic installation. We can start with the kickstart template based on the files available from `/var/lib/cobbler/kickstarts`. After creating the file, we copy it to `/var/lib/cobbler/kickstarts`.   
   
-> ####Creating a Profile
+> **Creating a Profile**
 
 Profiles are the core unit of provisioning and at least one profile must exist for every distribution to be provisioned.
 
@@ -45,7 +45,7 @@ The following command will create a profile and associate it with the distro pre
 
 Check the result with the `cobbler profile report`.   
 
->####Register a client machine and associate it with a profile
+> **Register a client machine and associate it with a profile**
    
 The last step is to associate a machine with the profiles we want them installed with.
   
@@ -53,7 +53,7 @@ The last step is to associate a machine with the profiles we want them installed
 
 Check the result with the `cobbler system report` command.   
 
->####Performing Installation
+> **Performing Installation**
 
 To perform a fully automatic installation using cobbler's configuration previously created, a machine must be configured to boot from the network.
 

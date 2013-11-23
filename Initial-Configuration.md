@@ -85,4 +85,4 @@ Restart the `xinetd` service to make TFTP available:
 
     # service xinetd restart
 
-Now we can add distributions and repositories, create profiles, and register systems.
+Follow [the next section](https://github.com/sibe/cobbler/wiki/Installing-CentOS) to add distributions and repositories, create profiles, and register systems.

@@ -4,10 +4,10 @@ The easiest way to add a distribution record, a "distro", to the cobbler configu
 
 To add the CentOS installation tree, mount the installation media and extract its content:
    
-
-    # mount /dev/cdrom /media
-    # cobbler import --path=/media --arch=x86_64 --name=CentOS-6.4
-   
+```
+# mount /dev/cdrom /media
+# cobbler import --path=/media --arch=x86_64 --name=CentOS-6.4
+```   
 Cobbler now copies the media content to the filesystem. It can take a while to complete.
 
 Check the result with the following command:

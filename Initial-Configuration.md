@@ -8,7 +8,7 @@ In Red Hat flavours distributions, Cobbler package is hosted by the EPEL Reposit
 
 Install the tool and the `dnsmasq` package, which we use for providing network parameters to clients. We also need to install the `pykickstart` package to enable the kickstart validator. As the root user, issue the install command:
 
-    # yum -y install cobbler dnsmasq
+    # yum -y install cobbler dnsmasq pykickstart
 
 
 Once the packages are installed, start the necessary services:
